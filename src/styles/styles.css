@@ -1,0 +1,68 @@
+
+
+*,*::before,*::after{
+    box-sizing: border-box;
+}
+
+.calculator-grid {
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    min-height: 100vh;
+    grid-template-columns: repeat(4, 80px);
+    grid-template-rows: minmax(100px, auto) repeat(5, 80px);
+    gap: 10px;
+    background: linear-gradient(to right, #3b3b3b, #000000);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  button {
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #444;
+    color: white;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #666;
+  }
+  
+  .span-two {
+    grid-column: span 2;
+  }
+  
+  .output {
+    grid-column: 1 / -1;
+    background-color: #000000;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px;
+    border-radius: 5px;
+  }
+  
+  .previous-operand {
+    color: rgba(255,255,255,0.75);
+    font-size: 1.2rem;
+  }
+  
+  .current-operand {
+    font-size: 2rem;
+  }
+  .my_Input{
+    padding:0rem;
+    padding-right: 0rem;
+    border:none;
+    color:aliceblue;
+    /* background-color: black; */
+    width: 330px;
+    font-size: 45px;
+    background-color:transparent;
+    border: none;
+    outline:none;
+  }
+  
